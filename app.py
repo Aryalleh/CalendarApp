@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# Copyright (c) 2026 Aryalleh (https://github.com/Aryalleh)
+# Required Notice: keep this header in all copies. Noncommercial use only; see LICENSE and NOTICE. [id: f4212f14-c978-4ced-ba24-121ee7ea0c1a]
 from flask import Flask, render_template, request, redirect, url_for, session
 from flask_socketio import SocketIO
 from google.oauth2.credentials import Credentials
